@@ -1,0 +1,11 @@
+# Table of contents
+# Learn more at https://jupyterbook.org/customize/toc.html
+
+format: jb-book
+root: intro
+chapters:
+- file: tugas1_ppw
+- file: tugas2_ppw
+- file: tugas3_ppw
+- file: tugas4_ppw
+
